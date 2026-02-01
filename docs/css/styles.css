@@ -1,0 +1,7 @@
+/* styles for Informatics site */
+:root{ --primary:#0d6efd; }
+body{ font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color:#222; }
+.site-header{ background: linear-gradient(90deg, var(--primary), #0b5ed7); color:white; }
+.card .nav-link{ color:#0d6efd; }
+.list-group-item-action:hover{ background:#f8f9fa; }
+footer{ border-top:1px solid #e9ecef; }
