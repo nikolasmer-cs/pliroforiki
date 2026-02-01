@@ -1,85 +1,17 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Informatics — AEPP (mirror)</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="/pliroforiki/docs/css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <base href="/docs/">
+    <title>Your Title</title>
 </head>
 <body>
-  <header class="site-header bg-dark text-white py-3">
-    <div class="container d-flex align-items-center">
-      <h1 class="h4 mb-0">Informatics — AEPP</h1>
-      <nav class="ms-auto">
-        <a class="text-white me-3" href="#problems">Problems</a>
-        <a class="text-white me-3" href="#lectures">Lectures</a>
-        <a class="text-white" href="#resources">Resources</a>
-      </nav>
-    </div>
-  </header>
-
-  <div class="container mt-4">
-    <div class="row">
-      <aside class="col-md-3 mb-4">
-        <div class="card">
-          <div class="card-body">
-            <h5 class="card-title">Navigation</h5>
-            <ul class="nav flex-column">
-              <li class="nav-item"><a class="nav-link" href="/pliroforiki/docs/problems/index.html">Problems by Year</a></li>
-              <li class="nav-item"><a class="nav-link" href="/pliroforiki/docs/lectures/index.html">Lectures & Slides</a></li>
-              <li class="nav-item"><a class="nav-link" href="/pliroforiki/docs/resources/index.html">Useful Links</a></li>
-              <li class="nav-item"><a class="nav-link" href="/pliroforiki/docs/about.html">About / Contact</a></li>
-            </ul>
-          </div>
-        </div>
-      </aside>
-
-      <main class="col-md-9">
-        <section id="hero" class="mb-4">
-          <div class="p-4 bg-light rounded">
-            <h2>Welcome</h2>
-            <p>This site is a mirror/template matching the layout of the example site. Replace the placeholder files with your own problems, solutions and lectures. Use the left menu to navigate.</p>
-          </div>
-        </section>
-
-        <section id="problems" class="mb-4">
-          <h3>Problems</h3>
-          <p>Organized by year — each year contains problem statements and solutions.</p>
-          <div class="list-group mb-3">
-            <a href="/pliroforiki/docs/problems/2025/index.html" class="list-group-item list-group-item-action">2025 Contest — Problems & Solutions (placeholder)</a>
-            <a href="/pliroforiki/docs/problems/archive.html" class="list-group-item list-group-item-action">Archive</a>
-          </div>
-        </section>
-
-        <section id="lectures" class="mb-4">
-          <h3>Lectures</h3>
-          <p>Slides and notes organized by topic.</p>
-          <ul>
-            <li><a href="/pliroforiki/docs/lectures/algorithms.pdf">Algorithms — slides (PDF placeholder)</a></li>
-          </ul>
-        </section>
-
-        <section id="resources" class="mb-4">
-          <h3>Resources</h3>
-          <ul>
-            <li><a href="https://cses.fi">CSES</a></li>
-            <li><a href="https://codeforces.com">Codeforces</a></li>
-            <li><a href="https://www.e-olymp.com">e-olymp</a></li>
-          </ul>
-        </section>
-
-      </main>
-    </div>
-  </div>
-
-  <footer class="bg-light py-3 mt-4">
-    <div class="container text-center small">
-      © nikolasmer-cs — Hosted on GitHub Pages
-    </div>
-  </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="/pliroforiki/docs/js/site.js"></script>
+    <nav id="mobile-nav">
+        <!-- Mobile Navigation Toggle -->
+        <button onclick="toggleNav()">☰</button>
+    </nav>
+    <script src="js/site.js"></script>
 </body>
 </html>
